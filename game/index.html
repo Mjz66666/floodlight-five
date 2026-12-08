@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Floodlight Five</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #100e1f; display: grid; place-items: center; min-height: 100vh; overflow: hidden }
+  canvas { display: block; width: min(100vw, 160vh); height: auto; touch-action: none; cursor: crosshair }
+</style>
+</head>
+<body>
+<canvas id="arena" width="1280" height="800" aria-label="Floodlight Five soccer. Enter to start. WASD or arrows to move, Shift to sprint, Space or J to pass or hold to shoot. Click a teammate to pass or the pitch to shoot."></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
